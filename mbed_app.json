@@ -3,9 +3,6 @@
         "MBED_CONF_MBED_TRACE_FEA_IPV6=0"
     ],
     "config": {
-        "blink_rate": {
-            "value": "200ms"
-        },
         "main-stack-size": {
             "value": 4096
         },

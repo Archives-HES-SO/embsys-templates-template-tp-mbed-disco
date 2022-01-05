@@ -21,9 +21,9 @@ check-job:
     - pio run -e DISCO_F
     - pio check -e DISCO_F --skip-packages
 
-test-job:
-  stage: test
-  tags:
-    - embsys
-  script:
-    - pio test -e DISCO_F --test-port /dev/ttyACM0
+# test-job:
+#   stage: test
+#   tags:
+#     - embsys
+#   script:
+#     - pio test -e DISCO_F --test-port /dev/ttyACM0
