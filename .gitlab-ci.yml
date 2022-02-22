@@ -20,6 +20,7 @@ check-job:
   script:
     - pio run -e DISCO_F
     - pio check -e DISCO_F --skip-packages
+    - pio test --without-uploading --without-testing
 
 # test-job:
 #   stage: test
