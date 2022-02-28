@@ -20,7 +20,7 @@
             "platform.stdio-convert-newlines": true,
             "platform.default-serial-baud-rate": 115200,
             "platform.cpu-stats-enabled": true,
-            "target.printf_lib": "minimal-printf",
+            "target.printf_lib": "std",
             "platform.minimal-printf-enable-floating-point": true,
             "platform.minimal-printf-set-floating-point-max-decimals": 2
         },
